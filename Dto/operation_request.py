@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 
 class OperationRequest(BaseModel):
-    operationName: str
-    n1: int
-    n2: int
+    opName:str
+    value1:int
+    value2:int
